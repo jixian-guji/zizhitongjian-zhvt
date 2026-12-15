@@ -1,0 +1,391 @@
+\documentclass{zhvt-classic}
+
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{graphicx}
+\definecolor{sealbrown}{HTML}{874434}
+\ExplSyntaxOn
+\color_set:nnn { sealbrown } { HTML } { 874434 }
+\ExplSyntaxOff
+
+\zhvtset{
+  grid color       = sealbrown,
+  main font        = GenRyuMin2TW-SB,
+  main font path   = C:/Users/Administrator/texmf/fonts/opentype/public/GenRyuMin2TW/,
+  jiazhu font      = GenRyuMin2TW-M,
+  jiazhu font path = C:/Users/Administrator/texmf/fonts/opentype/public/GenRyuMin2TW/,
+  shukou page number chars = 5,
+  shukou title chars = 4,
+}
+
+\title{资治通鉴}[资治通鉴　周秦纪　卷一至卷八][2.2]\author{宋·司马光　撰}
+\maker{闲叟漫記·重製}
+
+\ExplSyntaxOn
+\AtBeginDocument{
+  \dim_set:Nn \l__zhvt_shukou_chapter_title_start_dim
+    { \l__zhvt_shukou_title_height_dim + \l__zhvt_font_size_dim * 2 }
+  \dim_set:Nn \l__zhvt_shukou_page_number_start_dim
+    { \l__zhvt_shukou_chapter_title_start_dim + \l__zhvt_shukou_chapter_title_height_dim }
+}
+\ExplSyntaxOff
+
+\begin{document}
+\xeCJKDeclareCharClass{CJK}{"25A1}
+\xeCJKDeclareCharClass{CJK}{"25A0}
+\xeCJKDeclareCharClass{CJK}{"25CB}
+\xeCJKDeclareCharClass{CJK}{"25CE}
+\xeCJKDeclareCharClass{CJK}{"2500}
+\xeCJKDeclareCharClass{CJK}{"2506}
+\xeCJKDeclareCharClass{CJK}{"3013}
+\xeCJKDeclareCharClass{CJK}{"3016,"3017}
+\xeCJKDeclareCharClass{CJK}{"3005}
+\xeCJKDeclareCharClass{CJK}{"2237}
+
+\ExplSyntaxOn
+\cs_set_protected:Npn \__zhvt_set_shukou_content: {
+  \setstaticcontents * { title } {
+    \vbox_to_ht:nn { \l__zhvt_baseline_skip_dim } {
+      \vskip 14.2pt
+      \hbox_to_wd:nn { \l__zhvt_shukou_title_height_dim } {
+        \hfil
+        \rotatebox [ origin = c ] { 90 } { \includegraphics [ width = 7mm , height = 33.8mm ] { yshs.png } }
+        \hfil
+      }
+    }
+  }
+  \setdynamiccontents * { chapter }
+  { \color{sealbrown} \vbox { \vskip 8.2pt \hbox to \l__zhvt_shukou_chapter_title_height_dim
+    { \hfil \fontsize{18pt}{18pt}\selectfont \l__zhvt_title_str \quad \l__zhvt_chapter_title_tl \hfil } } }
+  \setdynamiccontents * { page~number } { \color{sealbrown}\vbox{\vskip 9.2pt\hbox to \l__zhvt_shukou_chapter_title_height_dim{\hfil\fontsize{16pt}{16pt}\selectfont \zhnum { page }\hfil}} }
+}
+\__zhvt_set_shukou_content:
+\ExplSyntaxOff
+
+% ===== 目录 =====
+\gridall
+\par\hspace{3.5em}资治通鉴　周秦纪
+\par\hspace{3.5em}卷第一
+\par\hspace{3.5em}卷第二
+\par\hspace{3.5em}卷第三
+\par\hspace{3.5em}卷第四
+\par\hspace{3.5em}卷第五
+\par\hspace{3.5em}卷第六
+\par\hspace{3.5em}卷第七
+\par\hspace{3.5em}卷第八
+
+% ===== 封面 =====
+\clearpage
+\ExplSyntaxOn
+\tl_set:Nn \l__zhvt_chapter_title_tl { 卷第一 }
+\tl_set:Nn \l__zhvt_title_display_tl { 卷第一 }
+\ExplSyntaxOff
+\maketitle
+
+
+% ===== 目录 =====
+\gridall
+\par\hspace{3.5em}资治通鉴　凡294卷
+\par\hspace{3.5em}卷第一
+\par\hspace{3.5em}卷第二
+\par\hspace{3.5em}卷第三
+\par\hspace{3.5em}卷第四
+\par\hspace{3.5em}卷第五
+\par\hspace{3.5em}卷第六
+\par\hspace{3.5em}卷第七
+\par\hspace{3.5em}卷第八
+\par\hspace{3.5em}卷第九
+\par\hspace{3.5em}卷第十
+\par\hspace{3.5em}卷第十一
+\par\hspace{3.5em}卷第十二
+\par\hspace{3.5em}卷第十三
+\par\hspace{3.5em}卷第十四
+\par\hspace{3.5em}卷第十五
+\par\hspace{3.5em}卷第十六
+\par\hspace{3.5em}卷第十七
+\par\hspace{3.5em}卷第十八
+\par\hspace{3.5em}卷第十九
+\par\hspace{3.5em}卷第二十
+\par\hspace{3.5em}卷第二十一
+\par\hspace{3.5em}卷第二十二
+\par\hspace{3.5em}卷第二十三
+\par\hspace{3.5em}卷第二十四
+\par\hspace{3.5em}卷第二十五
+\par\hspace{3.5em}卷第二十六
+\par\hspace{3.5em}卷第二十七
+\par\hspace{3.5em}卷第二十八
+\par\hspace{3.5em}卷第二十九
+\par\hspace{3.5em}卷第三十
+\par\hspace{3.5em}卷第三十一
+\par\hspace{3.5em}卷第三十二
+\par\hspace{3.5em}卷第三十三
+\par\hspace{3.5em}卷第三十四
+\par\hspace{3.5em}卷第三十五
+\par\hspace{3.5em}卷第三十六
+\par\hspace{3.5em}卷第三十七
+\par\hspace{3.5em}卷第三十八
+\par\hspace{3.5em}卷第三十九
+\par\hspace{3.5em}卷第四十
+\par\hspace{3.5em}卷第四十一
+\par\hspace{3.5em}卷第四十二
+\par\hspace{3.5em}卷第四十三
+\par\hspace{3.5em}卷第四十四
+\par\hspace{3.5em}卷第四十五
+\par\hspace{3.5em}卷第四十六
+\par\hspace{3.5em}卷第四十七
+\par\hspace{3.5em}卷第四十八
+\par\hspace{3.5em}卷第四十九
+\par\hspace{3.5em}卷第五十
+\par\hspace{3.5em}卷第五十一
+\par\hspace{3.5em}卷第五十二
+\par\hspace{3.5em}卷第五十三
+\par\hspace{3.5em}卷第五十四
+\par\hspace{3.5em}卷第五十五
+\par\hspace{3.5em}卷第五十六
+\par\hspace{3.5em}卷第五十七
+\par\hspace{3.5em}卷第五十八
+\par\hspace{3.5em}卷第五十九
+\par\hspace{3.5em}卷第六十
+\par\hspace{3.5em}卷第六十一
+\par\hspace{3.5em}卷第六十二
+\par\hspace{3.5em}卷第六十三
+\par\hspace{3.5em}卷第六十四
+\par\hspace{3.5em}卷第六十五
+\par\hspace{3.5em}卷第六十六
+\par\hspace{3.5em}卷第六十七
+\par\hspace{3.5em}卷第六十八
+\par\hspace{3.5em}卷第六十九
+\par\hspace{3.5em}卷第七十
+\par\hspace{3.5em}卷第七十一
+\par\hspace{3.5em}卷第七十二
+\par\hspace{3.5em}卷第七十三
+\par\hspace{3.5em}卷第七十四
+\par\hspace{3.5em}卷第七十五
+\par\hspace{3.5em}卷第七十六
+\par\hspace{3.5em}卷第七十七
+\par\hspace{3.5em}卷第七十八
+\par\hspace{3.5em}卷第七十九
+\par\hspace{3.5em}卷第八十
+\par\hspace{3.5em}卷第八十一
+\par\hspace{3.5em}卷第八十二
+\par\hspace{3.5em}卷第八十三
+\par\hspace{3.5em}卷第八十四
+\par\hspace{3.5em}卷第八十五
+\par\hspace{3.5em}卷第八十六
+\par\hspace{3.5em}卷第八十七
+\par\hspace{3.5em}卷第八十八
+\par\hspace{3.5em}卷第八十九
+\par\hspace{3.5em}卷第九十
+\par\hspace{3.5em}卷第九十一
+\par\hspace{3.5em}卷第九十二
+\par\hspace{3.5em}卷第九十三
+\par\hspace{3.5em}卷第九十四
+\par\hspace{3.5em}卷第九十五
+\par\hspace{3.5em}卷第九十六
+\par\hspace{3.5em}卷第九十七
+\par\hspace{3.5em}卷第九十八
+\par\hspace{3.5em}卷第九十九
+\par\hspace{3.5em}卷第一百
+\par\hspace{3.5em}卷第一百零一
+\par\hspace{3.5em}卷第一百零二
+\par\hspace{3.5em}卷第一百零三
+\par\hspace{3.5em}卷第一百零四
+\par\hspace{3.5em}卷第一百零五
+\par\hspace{3.5em}卷第一百零六
+\par\hspace{3.5em}卷第一百零七
+\par\hspace{3.5em}卷第一百零八
+\par\hspace{3.5em}卷第一百零九
+\par\hspace{3.5em}卷第一百一十
+\par\hspace{3.5em}卷第一百一十一
+\par\hspace{3.5em}卷第一百一十二
+\par\hspace{3.5em}卷第一百一十三
+\par\hspace{3.5em}卷第一百一十四
+\par\hspace{3.5em}卷第一百一十五
+\par\hspace{3.5em}卷第一百一十六
+\par\hspace{3.5em}卷第一百一十七
+\par\hspace{3.5em}卷第一百一十八
+\par\hspace{3.5em}卷第一百一十九
+\par\hspace{3.5em}卷第一百二十
+\par\hspace{3.5em}卷第一百二十一
+\par\hspace{3.5em}卷第一百二十二
+\par\hspace{3.5em}卷第一百二十三
+\par\hspace{3.5em}卷第一百二十四
+\par\hspace{3.5em}卷第一百二十五
+\par\hspace{3.5em}卷第一百二十六
+\par\hspace{3.5em}卷第一百二十七
+\par\hspace{3.5em}卷第一百二十八
+\par\hspace{3.5em}卷第一百二十九
+\par\hspace{3.5em}卷第一百三十
+\par\hspace{3.5em}卷第一百三十一
+\par\hspace{3.5em}卷第一百三十二
+\par\hspace{3.5em}卷第一百三十三
+\par\hspace{3.5em}卷第一百三十四
+\par\hspace{3.5em}卷第一百三十五
+\par\hspace{3.5em}卷第一百三十六
+\par\hspace{3.5em}卷第一百三十七
+\par\hspace{3.5em}卷第一百三十八
+\par\hspace{3.5em}卷第一百三十九
+\par\hspace{3.5em}卷第一百四十
+\par\hspace{3.5em}卷第一百四十一
+\par\hspace{3.5em}卷第一百四十二
+\par\hspace{3.5em}卷第一百四十三
+\par\hspace{3.5em}卷第一百四十四
+\par\hspace{3.5em}卷第一百四十五
+\par\hspace{3.5em}卷第一百四十六
+\par\hspace{3.5em}卷第一百四十七
+\par\hspace{3.5em}卷第一百四十八
+\par\hspace{3.5em}卷第一百四十九
+\par\hspace{3.5em}卷第一百五十
+\par\hspace{3.5em}卷第一百五十一
+\par\hspace{3.5em}卷第一百五十二
+\par\hspace{3.5em}卷第一百五十三
+\par\hspace{3.5em}卷第一百五十四
+\par\hspace{3.5em}卷第一百五十五
+\par\hspace{3.5em}卷第一百五十六
+\par\hspace{3.5em}卷第一百五十七
+\par\hspace{3.5em}卷第一百五十八
+\par\hspace{3.5em}卷第一百五十九
+\par\hspace{3.5em}卷第一百六十
+\par\hspace{3.5em}卷第一百六十一
+\par\hspace{3.5em}卷第一百六十二
+\par\hspace{3.5em}卷第一百六十三
+\par\hspace{3.5em}卷第一百六十四
+\par\hspace{3.5em}卷第一百六十五
+\par\hspace{3.5em}卷第一百六十六
+\par\hspace{3.5em}卷第一百六十七
+\par\hspace{3.5em}卷第一百六十八
+\par\hspace{3.5em}卷第一百六十九
+\par\hspace{3.5em}卷第一百七十
+\par\hspace{3.5em}卷第一百七十一
+\par\hspace{3.5em}卷第一百七十二
+\par\hspace{3.5em}卷第一百七十三
+\par\hspace{3.5em}卷第一百七十四
+\par\hspace{3.5em}卷第一百七十五
+\par\hspace{3.5em}卷第一百七十六
+\par\hspace{3.5em}卷第一百七十七
+\par\hspace{3.5em}卷第一百七十八
+\par\hspace{3.5em}卷第一百七十九
+\par\hspace{3.5em}卷第一百八十
+\par\hspace{3.5em}卷第一百八十一
+\par\hspace{3.5em}卷第一百八十二
+\par\hspace{3.5em}卷第一百八十三
+\par\hspace{3.5em}卷第一百八十四
+\par\hspace{3.5em}卷第一百八十五
+\par\hspace{3.5em}卷第一百八十六
+\par\hspace{3.5em}卷第一百八十七
+\par\hspace{3.5em}卷第一百八十八
+\par\hspace{3.5em}卷第一百八十九
+\par\hspace{3.5em}卷第一百九十
+\par\hspace{3.5em}卷第一百九十一
+\par\hspace{3.5em}卷第一百九十二
+\par\hspace{3.5em}卷第一百九十三
+\par\hspace{3.5em}卷第一百九十四
+\par\hspace{3.5em}卷第一百九十五
+\par\hspace{3.5em}卷第一百九十六
+\par\hspace{3.5em}卷第一百九十七
+\par\hspace{3.5em}卷第一百九十八
+\par\hspace{3.5em}卷第一百九十九
+\par\hspace{3.5em}卷第二百
+\par\hspace{3.5em}卷第二百零一
+\par\hspace{3.5em}卷第二百零二
+\par\hspace{3.5em}卷第二百零三
+\par\hspace{3.5em}卷第二百零四
+\par\hspace{3.5em}卷第二百零五
+\par\hspace{3.5em}卷第二百零六
+\par\hspace{3.5em}卷第二百零七
+\par\hspace{3.5em}卷第二百零八
+\par\hspace{3.5em}卷第二百零九
+\par\hspace{3.5em}卷第二百一十
+\par\hspace{3.5em}卷第二百一十一
+\par\hspace{3.5em}卷第二百一十二
+\par\hspace{3.5em}卷第二百一十三
+\par\hspace{3.5em}卷第二百一十四
+\par\hspace{3.5em}卷第二百一十五
+\par\hspace{3.5em}卷第二百一十六
+\par\hspace{3.5em}卷第二百一十七
+\par\hspace{3.5em}卷第二百一十八
+\par\hspace{3.5em}卷第二百一十九
+\par\hspace{3.5em}卷第二百二十
+\par\hspace{3.5em}卷第二百二十一
+\par\hspace{3.5em}卷第二百二十二
+\par\hspace{3.5em}卷第二百二十三
+\par\hspace{3.5em}卷第二百二十四
+\par\hspace{3.5em}卷第二百二十五
+\par\hspace{3.5em}卷第二百二十六
+\par\hspace{3.5em}卷第二百二十七
+\par\hspace{3.5em}卷第二百二十八
+\par\hspace{3.5em}卷第二百二十九
+\par\hspace{3.5em}卷第二百三十
+\par\hspace{3.5em}卷第二百三十一
+\par\hspace{3.5em}卷第二百三十二
+\par\hspace{3.5em}卷第二百三十三
+\par\hspace{3.5em}卷第二百三十四
+\par\hspace{3.5em}卷第二百三十五
+\par\hspace{3.5em}卷第二百三十六
+\par\hspace{3.5em}卷第二百三十七
+\par\hspace{3.5em}卷第二百三十八
+\par\hspace{3.5em}卷第二百三十九
+\par\hspace{3.5em}卷第二百四十
+\par\hspace{3.5em}卷第二百四十一
+\par\hspace{3.5em}卷第二百四十二
+\par\hspace{3.5em}卷第二百四十三
+\par\hspace{3.5em}卷第二百四十四
+\par\hspace{3.5em}卷第二百四十五
+\par\hspace{3.5em}卷第二百四十六
+\par\hspace{3.5em}卷第二百四十七
+\par\hspace{3.5em}卷第二百四十八
+\par\hspace{3.5em}卷第二百四十九
+\par\hspace{3.5em}卷第二百五十
+\par\hspace{3.5em}卷第二百五十一
+\par\hspace{3.5em}卷第二百五十二
+\par\hspace{3.5em}卷第二百五十三
+\par\hspace{3.5em}卷第二百五十四
+\par\hspace{3.5em}卷第二百五十五
+\par\hspace{3.5em}卷第二百五十六
+\par\hspace{3.5em}卷第二百五十七
+\par\hspace{3.5em}卷第二百五十八
+\par\hspace{3.5em}卷第二百五十九
+\par\hspace{3.5em}卷第二百六十
+\par\hspace{3.5em}卷第二百六十一
+\par\hspace{3.5em}卷第二百六十二
+\par\hspace{3.5em}卷第二百六十三
+\par\hspace{3.5em}卷第二百六十四
+\par\hspace{3.5em}卷第二百六十五
+\par\hspace{3.5em}卷第二百六十六
+\par\hspace{3.5em}卷第二百六十七
+\par\hspace{3.5em}卷第二百六十八
+\par\hspace{3.5em}卷第二百六十九
+\par\hspace{3.5em}卷第二百七十
+\par\hspace{3.5em}卷第二百七十一
+\par\hspace{3.5em}卷第二百七十二
+\par\hspace{3.5em}卷第二百七十三
+\par\hspace{3.5em}卷第二百七十四
+\par\hspace{3.5em}卷第二百七十五
+\par\hspace{3.5em}卷第二百七十六
+\par\hspace{3.5em}卷第二百七十七
+\par\hspace{3.5em}卷第二百七十八
+\par\hspace{3.5em}卷第二百七十九
+\par\hspace{3.5em}卷第二百八十
+\par\hspace{3.5em}卷第二百八十一
+\par\hspace{3.5em}卷第二百八十二
+\par\hspace{3.5em}卷第二百八十三
+\par\hspace{3.5em}卷第二百八十四
+\par\hspace{3.5em}卷第二百八十五
+\par\hspace{3.5em}卷第二百八十六
+\par\hspace{3.5em}卷第二百八十七
+\par\hspace{3.5em}卷第二百八十八
+\par\hspace{3.5em}卷第二百八十九
+\par\hspace{3.5em}卷第二百九十
+\par\hspace{3.5em}卷第二百九十一
+\par\hspace{3.5em}卷第二百九十二
+\par\hspace{3.5em}卷第二百九十三
+\par\hspace{3.5em}卷第二百九十四
+
+% ===== 封面 =====
+\clearpage
+\ExplSyntaxOn
+	l_set:Nn \l__zhvt_chapter_title_tl { 卷第一 }
+	l_set:Nn \l__zhvt_title_display_tl { 卷第一 }
+\ExplSyntaxOff
+\maketitle
+\end{document}
